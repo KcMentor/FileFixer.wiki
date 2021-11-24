@@ -61,18 +61,38 @@ require additional time to accommodate changes.
 
 ## Use Cases
 ### Use Case 1
-**Use case name: ** Uploading 
-**Use Case Desciption: ** 
+**Use case name:** Uploading Files To Rename
 
-The user uploads
+**Actor:** Teacher
 
-## Target Students
+**Use Case Description:** The user uploads a collection of PDF files to be renamed and CSV files in a folder named "filesToRename", which is nested in the application folder.
 
-#Deign
-Design patterns uSed, Conformance to SOLID, Class Diagram
+### Use Case 2
+**Use case name:** Retrieving Reanmed File
 
-Implementation
+**Actor:** Teacher
+
+**Use Case Description:** Once the file has been renamed the teacher navigates to the folder where the program is used and accesses the nested folder named "RenamedFiles"
+
+## Target Audience
+* Education Institutons 
+
+
+# Design
+## Design Patterns Used
+* Facade
+
+This design pattern was used as it allowed us to abstract the wide array of complex logic and functionality from the user.
+
+As seen in the image below, the class FileFixer is designed to be the facade in this instance. As it makes use of all the complex functionalities and other classes or methods from the project. This is seen amongst the various methods such as "fixFiles" which, uses the "readerCSV" class to read the information from the CSV file, in addition to this other methods and classes are also used within the FileFixer class to execute functionality such as reading the pdf file names, renaming the files, checking the existing format of files and adding a renamed file to the nested file directory.
+
+
+* Strategy 
+
+## Class Diagram
+
+# Implementation
 How to run, Setup requirements
 
-Testing and Evaluation
+# Testing and Evaluation
 Test Cases and Suites, Demo video link
